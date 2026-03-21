@@ -1,2 +1,3 @@
-# simple-music-streaming-1tii
-A music streaming service for modern development workflows
+# Simple Music Streaming 1Tii
+
+A music streaming service for modern development workflows.
